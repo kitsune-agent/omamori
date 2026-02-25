@@ -1,0 +1,22 @@
+{
+  "name": "omamori",
+  "version": "0.1.0",
+  "description": "Context budget analyzer for AI agent tool configurations. Protect your agent's reasoning capacity.",
+  "type": "module",
+  "bin": {
+    "omamori": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "bun build src/index.ts --outfile dist/index.js --target node",
+    "dev": "bun run src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": ["mcp", "context-window", "ai-agent", "token-counting", "cli", "devtools"],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5",
+    "vitest": "^4.0.18"
+  }
+}
